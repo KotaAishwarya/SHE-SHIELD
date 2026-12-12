@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SHE-SHIELD</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Leaflet Map -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+
+<body>
+
+    <h1 class="title">SHE-SHIELD</h1>
+    <p class="subtitle">Smart Women Safety System</p>
+
+    <!-- Location -->
+    <div class="card">
+        <p><b>Latitude:</b> <span id="lat">--</span></p>
+        <p><b>Longitude:</b> <span id="lon">--</span></p>
+    </div>
+    <div id="zoneStatus" class="zone-status safe">
+    SAFE ZONE
+    </div>
+    <!-- Risk Warning -->
+    <div id="riskWarning" class="risk-warning hidden">
+        ⚠ HIGH RISK ZONE DETECTED ⚠
+    </div>
+
+    <!-- MAP -->
+    <div id="map"></div>
+
+    <!-- SOS BUTTON -->
+    <button id="sosBtn">SOS</button>
+<div id="emergencyLog" style="
+    margin-top:20px;
+    padding:15px;
+    background:#111;
+    color:white;
+    width:80%;
+    margin:auto;
+    border-radius:10px;
+    display:none;
+">
+    <h3>🚨 Emergency Actions</h3>
+    <ul id="logList"></ul>
+</div>
+
+
+    <!-- JS -->
+    <script src="app.js"></script>
+
+</body>
+</html>

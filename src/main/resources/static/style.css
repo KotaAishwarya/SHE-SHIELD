@@ -1,0 +1,93 @@
+/* 🌑 Full Dark Background */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+/* 🔴 Title */
+.title {
+    color: red;
+    font-size: 40px;
+    margin-top: 20px;
+}
+
+/* ✨ Subtitle */
+.subtitle {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* 📦 Card (Location Box) */
+.card {
+    background-color: #111;
+    padding: 20px;
+    margin: 20px auto;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px red;
+}
+
+/* ⚠ Risk Warning Banner */
+.risk-warning {
+    background: red;
+    color: white;
+    padding: 15px;
+    font-weight: bold;
+    animation: blink 1s infinite;
+}
+
+.hidden {
+    display: none;
+}
+
+/* 🔥 Blinking Effect */
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0.4; }
+    100% { opacity: 1; }
+}
+
+/* 🗺 Map Styling */
+#map {
+    height: 350px;
+    width: 90%;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+
+/* 🔴 SOS Button */
+#sosBtn {
+    background: red;
+    color: white;
+    border: none;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    font-size: 30px;
+    margin-top: 20px;
+    cursor: pointer;
+    box-shadow: 0 0 40px red;
+    transition: 0.3s;
+}
+
+/* ✨ Hover Effect */
+#sosBtn:hover {
+    transform: scale(1.1);
+}
+.zone-status {
+    margin-top: 10px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.safe {
+    color: #00ff88;
+}
+
+.danger {
+    color: red;
+    animation: blink 1s infinite;
+}
